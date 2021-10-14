@@ -24,3 +24,15 @@ The dynamic portion of the hook name, `$prefix`, refers to the prefix defined on
 `$args`
 	*(array)*	Additional arguments passed to the template. 										 								
 
+<br>
+
+## See Also
+
+* [Template class](https://github.com/jprieton/jp-toolkit-html-helper/wiki/Template-class)
+
+<br>
+
+## Change log
+| Version | Description |
+| ------- | ----------- |
+| 1.2.0   | Introduced  |
