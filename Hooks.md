@@ -1,0 +1,1 @@
+[{$prefix}_get_template_part](#)
