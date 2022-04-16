@@ -25,7 +25,7 @@ composer install
 Run the installation script:
 
 ``` bash
-bin/install-wp-tests.sh dbname dbuser dbpass dbhost latest
+bash bin/install-wp-tests.sh dbname dbuser dbpass dbhost latest
 ```
 
 Where
